@@ -123,8 +123,8 @@ and change it to
 if (name == “base” || name == “backWall” || name == “rightWall”
 || name == “leftWall”) {break}
 17.After running the app to make sure the walls are not movable, head back into
-MainScene and navigate to the Node Inspector. Make sure to uncheck the Visibility box
-for each wall to make sure they will be invisible.
+MainScene and navigate to the Node Inspector. Make sure to check the Visibility box
+for each wall to make sure they will be hidden.
 18.Now that the main function of our Black Stacking game is complete, we will add a simple
 SpriteKit overlay that tells us the name of an object when we tap on it. To do this, go to
 File -> New -> New File and create a new Swift File named OverlayScene.
